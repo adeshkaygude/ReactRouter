@@ -1,32 +1,42 @@
 import React from "react";
 import Header from "./Header";
-import { Route, Routes } from "react-router";
 import Home from "./Home";
-import About from "./about/About";
-import Product from "./Product";
-import Services from "./services/Services";
-import NotFound from "./NotFound";
-import Overview from "./about/Overview";
-import Team from "./about/Team";
+import Footer from "./Footer";
+import About from "./About";
 
+import Product from "./Product";
+import Contact from "./Contact";
+import { Routes, Route } from "react-router";
+import NotFound from "./NotFound";
+import Services from "./Services";
+import Team from "./Team";
+import Overview from "./Overview";
 const BasicRouting = () => {
   return (
     <>
       <Header />
       <main>
         <Routes>
+          {/* http://localhost:3000/ */}
           <Route element={<Home />} index />
+          {/* http://localhost:3000/about */}
           <Route element={<About />} path="about">
             <Route index element={<Overview />} />
             <Route path="team" element={<Team />} />
+            <Route path="overview" element={<Overview />} />
           </Route>
-          <Route element={<Product />} path="product" />
-          <Route element={<Services />} path="service/*" />
+          {/* http://localhost:3000/services */}
+
+          <Route element={<Services />} path="services/*" />
+          <Route element={<Product />} path="products" />
+          <Route element={<Contact />} path="contact" />
+          {/* http://localhost:3000/servicesfjfjiodhgohoh */}
+
           <Route element={<NotFound />} path="*" />
         </Routes>
       </main>
+      <Footer />
     </>
   );
 };
-
 export default BasicRouting;

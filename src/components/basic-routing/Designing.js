@@ -2,10 +2,10 @@ import React from "react";
 
 const Designing = () => {
   return (
-    <div>
-      <h3>designing </h3>
-      <p>{"Desingnation contact ".repeat(50)}</p>
-    </div>
+    <>
+      <h3>Designing</h3>
+      <p>{"Designing content ".repeat(90)}</p>
+    </>
   );
 };
 
