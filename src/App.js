@@ -1,12 +1,16 @@
 import "./App.css";
-import BasicRouting from "./components/basic-routing/BasicRouting";
+import Portfolio from "./components/portfolio/componentsPortfolio/Portfolio";
+
+// import BasicRouting from "./components/basic-routing/BasicRouting";
 // import Header from "./components/portfolio/Header";
 
 function App() {
   return (
     <div className="App">
-      <BasicRouting />
+      {/* <BasicRouting /> */}
       {/* <Header /> */}
+
+      <Portfolio />
     </div>
   );
 }
