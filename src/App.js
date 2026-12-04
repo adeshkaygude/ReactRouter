@@ -1,16 +1,13 @@
 import "./App.css";
-import Portfolio from "./components/portfolio/componentsPortfolio/Portfolio";
-
 // import BasicRouting from "./components/basic-routing/BasicRouting";
-// import Header from "./components/portfolio/Header";
-
+import PlayerTask from "./components/route-params/PlayerTask";
+// import Portfolio from "./components/portfolio/componentsPortfolio/Portfolio";
 function App() {
   return (
     <div className="App">
       {/* <BasicRouting /> */}
-      {/* <Header /> */}
-
-      <Portfolio />
+      {/* <Portfolio /> */}
+      <PlayerTask />
     </div>
   );
 }

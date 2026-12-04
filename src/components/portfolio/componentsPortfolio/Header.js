@@ -9,6 +9,9 @@ const Header = () => {
         backgroundColor: "#222",
         padding: "20px",
         color: "white",
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
       }}
     >
       <h2>My Portfolio</h2>
@@ -17,9 +20,10 @@ const Header = () => {
         style={{
           display: "flex",
           gap: "20px",
+          alignItems: "center",
         }}
       >
-        <Link to="/" style={{ color: "white" }}>
+        <Link to="/" style={{ color: "white", textDecoration: "none" }}>
           Home
         </Link>
 

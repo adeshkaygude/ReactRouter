@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "avatar": "https://documents.iplt20.com/ipl/IPLHeadshot2025/2.png",
+    "age": 38,
+    "birthDate": "1988-11-05"
+  },
+  {
+    "id": 2,
+    "name": "Rohit Sharma",
+    "avatar": "https://documents.iplt20.com/ipl/IPLHeadshot2025/6.png",
+    "age": 39,
+    "birthDate": "1987-04-30"
+  },
+  {
+    "id": 3,
+    "name": "MS Dhoni",
+    "avatar": "https://documents.iplt20.com/ipl/IPLHeadshot2025/57.png",
+    "age": 45,
+    "birthDate": "1981-07-07"
+  },
+  {
+    "id": 4,
+    "name": "Hardik Pandya",
+    "avatar": "https://documents.iplt20.com/ipl/IPLHeadshot2025/54.png",
+    "age": 33,
+    "birthDate": "1993-10-11"
+  },
+  {
+    "id": 5,
+    "name": "Jasprit Bumrah",
+    "avatar": "https://documents.iplt20.com/ipl/IPLHeadshot2025/1124.png",
+    "age": 32,
+    "birthDate": "1993-12-06"
+  },
+  {
+    "id": 6,
+    "name": "Shubman Gill",
+    "avatar": "https://documents.iplt20.com/ipl/IPLHeadshot2025/62.png",
+    "age": 27,
+    "birthDate": "1999-09-08"
+  },
+  {
+    "id": 7,
+    "name": "KL Rahul",
+    "avatar": "https://documents.iplt20.com/ipl/IPLHeadshot2025/19.png",
+    "age": 34,
+    "birthDate": "1992-04-18"
+  },
+  {
+    "id": 8,
+    "name": "Ravindra Jadeja",
+    "avatar": "https://documents.iplt20.com/ipl/IPLHeadshot2025/9.png",
+    "age": 36,
+    "birthDate": "1989-12-06"
+  }
+]
