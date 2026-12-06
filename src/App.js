@@ -1,5 +1,7 @@
 import "./App.css";
-import ProductTask from "./components/taskProductCriteria/ProductTask";
+import NavBar from "./components/practice-routing/NavBar";
+// import PracticeRoute from "./components/practice-routing/PracticeRoute";
+// import ProductTask from "./components/taskProductCriteria/ProductTask";
 // import ProductTask from "./components/taskProductCriteria/ProductTask";
 // import BasicRouting from "./components/basic-routing/BasicRouting";
 // import PlayerTask from "./components/route-params/PlayerTask";
@@ -10,7 +12,9 @@ function App() {
       {/* <BasicRouting /> */}
       {/* <Portfolio /> */}
       {/* <PlayerTask /> */}
-      <ProductTask/>
+      {/* <ProductTask/> */}
+      {/* <PracticeRoute /> */}
+      <NavBar />
     </div>
   );
 }
