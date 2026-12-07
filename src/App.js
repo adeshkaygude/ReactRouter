@@ -1,10 +1,11 @@
 import "./App.css";
-import PlayerTask from "./components/practice-routing/PlayerTask";
+
+import ProductTask from "./components/practice-routing/ProductTask";
 
 function App() {
   return (
     <div className="App">
-      <PlayerTask />
+      <ProductTask />
     </div>
   );
 }
