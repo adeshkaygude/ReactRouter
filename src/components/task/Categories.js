@@ -10,6 +10,7 @@ import { NavLink } from "react-router";
 const Categories = () => {
   return (
     <Stack spacing={2}>
+      <h2>main branch</h2>
       <NavLink
         to="/all"
         style={({ isActive }) => ({
