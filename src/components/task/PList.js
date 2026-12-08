@@ -1,6 +1,6 @@
 import React, { useMemo } from "react";
 
-import { Link, useParams } from "react-router";
+import { Link, useParams, useSearchParams } from "react-router";
 
 import data from "./product.json";
 
@@ -44,19 +44,32 @@ const Product = ({ id, thumbnail, title, price, desc }) => {
 
 const PList = () => {
   const { category } = useParams();
+  const [searchParams] = useSearchParams();
+  const brandParam = searchParams.get("brand");
 
   const products = useMemo(() => {
+    let categoryProducts;
     // All categories ke products
     if (!category || category === "all") {
-      return data.categories.flatMap((cat) => cat.products);
+      categoryProducts = data.categories.flatMap((cat) => cat.products);
+    } else {
+      // Selected category ke products
+      const selectedCategory = data.categories.find(
+        (cat) => cat.id === Number(category),
+      );
+      categoryProducts = selectedCategory ? selectedCategory.products : [];
     }
-    // Selected category ke products
-    const selectedCategory = data.categories.find(
-      (cat) => cat.id === Number(category),
-    );
 
-    return selectedCategory ? selectedCategory.products : [];
-  }, [category]);
+    const selectedBrands = brandParam
+      ? brandParam.split(",").filter(Boolean)
+      : [];
+
+    if (selectedBrands.length > 0) {
+      return categoryProducts.filter((p) => selectedBrands.includes(p.brand));
+    }
+
+    return categoryProducts;
+  }, [category, brandParam]);
 
   return (
     <>
