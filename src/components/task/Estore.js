@@ -1,9 +1,6 @@
 import React from "react";
-import Container from "@mui/material/Container";
-import Grid from "@mui/material/Grid";
-import Paper from "@mui/material/Paper";
 
-import { Navigate, Route, Routes } from "react-router";
+import { Routes, Route, Navigate } from "react-router";
 
 import Categories from "./Categories";
 import PList from "./PList";
@@ -11,30 +8,41 @@ import ProductDetails from "./ProductDetails";
 
 const Estore = () => {
   return (
-    <Container sx={{ mt: 3 }}>
-      <Grid container spacing={2}>
-        {/* Left Side - Categories */}
-        <Grid size={{ xs: 12, md: 4, lg: 3 }}>
-          <Paper sx={{ p: 2 }}>
-            <h3>Categories</h3>
-            <Categories />
-          </Paper>
-        </Grid>
+    <div
+      style={{
+        display: "flex",
+        gap: "20px",
+        padding: "20px",
+        flexWrap: "wrap",
+      }}
+    >
+      {/* Left Side */}
+      <div
+        style={{
+          width: "250px",
+          border: "1px solid #ddd",
+          padding: "15px",
+          borderRadius: "8px",
+        }}
+      >
+        <h2>Categories</h2>
 
-        {/* Right Side - Products and Details */}
-        <Grid size={{ xs: 12, md: 8, lg: 9 }}>
-          <Routes>
-            <Route index element={<Navigate to="/all" replace />} />
+        <Categories />
+      </div>
 
-            <Route path="all" element={<PList />} />
+      {/* Right Side */}
+      <div style={{ flex: 1, minWidth: "280px" }}>
+        <Routes>
+          <Route index element={<Navigate to="/all" replace />} />
 
-            <Route path=":category" element={<PList />} />
+          <Route path="all" element={<PList />} />
 
-            <Route path="details/:productId" element={<ProductDetails />} />
-          </Routes>
-        </Grid>
-      </Grid>
-    </Container>
+          <Route path=":category" element={<PList />} />
+
+          <Route path="details/:productId" element={<ProductDetails />} />
+        </Routes>
+      </div>
+    </div>
   );
 };
 

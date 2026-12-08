@@ -1,25 +1,25 @@
 import React from "react";
 
-import data from "./product.json";
-
-import Stack from "@mui/material/Stack";
-import Button from "@mui/material/Button";
-
 import { NavLink } from "react-router";
+
+import data from "./product.json";
 
 const Categories = () => {
   return (
-    <Stack spacing={2}>
+    <div>
       <NavLink
         to="/all"
         style={({ isActive }) => ({
+          display: "block",
+          padding: "10px",
+          marginBottom: "8px",
+          backgroundColor: isActive ? "#bdbdbd" : "#eeeeee",
+          color: "black",
           textDecoration: "none",
-          color: isActive ? "black" : "inherit",
+          borderRadius: "5px",
         })}
       >
-        <Button variant="contained" fullWidth>
-          All Categories
-        </Button>
+        All Categories
       </NavLink>
 
       {data.categories.map((cat) => (
@@ -27,16 +27,19 @@ const Categories = () => {
           key={cat.id}
           to={`/${cat.id}`}
           style={({ isActive }) => ({
+            display: "block",
+            padding: "10px",
+            marginBottom: "8px",
+            backgroundColor: isActive ? "#bdbdbd" : "#eeeeee",
+            color: "black",
             textDecoration: "none",
-            color: isActive ? "black" : "inherit",
+            borderRadius: "5px",
           })}
         >
-          <Button variant="contained" fullWidth>
-            {cat.category}
-          </Button>
+          {cat.category}
         </NavLink>
       ))}
-    </Stack>
+    </div>
   );
 };
 

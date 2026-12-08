@@ -1,38 +1,48 @@
 import React from "react";
 
-import { useParams } from "react-router";
+import { useParams, Link } from "react-router";
 
 import data from "./product.json";
 
 const ProductDetails = () => {
   const { productId } = useParams();
 
-  // Product and its category find karna
+  // Find category
   const category = data.categories.find((cat) =>
     cat.products.some((p) => p.id === Number(productId)),
   );
 
-  const prod = category?.products.find((p) => p.id === Number(productId));
+  // Find product
+  const product = category?.products.find((p) => p.id === Number(productId));
 
-  if (!prod) {
-    return <h3>Product Not Found</h3>;
+  if (!product) {
+    return <h2>Product Not Found</h2>;
   }
 
   return (
-    <>
+    <div
+      style={{
+        padding: "20px",
+        border: "1px solid #ddd",
+        borderRadius: "8px",
+      }}
+    >
       <h2>Product Details</h2>
 
       <img
-        src={prod.image}
-        alt={prod.title}
-        width="250"
-        style={{ objectFit: "contain" }}
+        src={product.image}
+        alt={product.title}
+        style={{
+          width: "250px",
+          height: "250px",
+          objectFit: "contain",
+        }}
       />
 
-      <h2>{prod.title}</h2>
+      <h2>{product.title}</h2>
 
       <p>
-        <b>Product ID:</b> {prod.id}
+        <b>Product ID:</b> {product.id}
       </p>
 
       <p>
@@ -40,21 +50,31 @@ const ProductDetails = () => {
       </p>
 
       <p>
-        <b>Category ID:</b> {category.id}
+        <b>Brand:</b> {product.brand}
       </p>
 
       <p>
-        <b>Brand:</b> {prod.brand}
+        <b>Price:</b> ₹{product.price}
       </p>
 
       <p>
-        <b>Price:</b> ₹{prod.price}
+        <b>Description:</b> {product.desc}
       </p>
 
-      <p>
-        <b>Description:</b> {prod.desc}
-      </p>
-    </>
+      <Link
+        to={`/${category.id}`}
+        style={{
+          display: "inline-block",
+          padding: "10px 15px",
+          backgroundColor: "#1976d2",
+          color: "white",
+          textDecoration: "none",
+          borderRadius: "5px",
+        }}
+      >
+        Back to Products
+      </Link>
+    </div>
   );
 };
 
