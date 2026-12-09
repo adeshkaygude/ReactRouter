@@ -8,7 +8,7 @@ import Card from "@mui/material/Card";
 import Grid from "@mui/material/Grid";
 import Box from "@mui/material/Box";
 
-const Product = ({ id, thumbnail, title, price, desc }) => {
+const Product = ({ id, thumbnail, title, brand, price, desc }) => {
   return (
     <Card sx={{ height: "100%" }}>
       <Link
@@ -30,6 +30,10 @@ const Product = ({ id, thumbnail, title, price, desc }) => {
 
         <Box sx={{ p: 2 }}>
           <h3>{title}</h3>
+
+          <p>
+            <b>Brand:</b> {brand}
+          </p>
 
           <p>
             <b>Price:</b> ₹{price}
