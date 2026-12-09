@@ -11,6 +11,7 @@ import Box from "@mui/material/Box";
 const Product = ({ id, thumbnail, title, brand, price, desc }) => {
   return (
     <Card sx={{ height: "100%" }}>
+      
       <Link
         to={`/details/${id}`}
         style={{
