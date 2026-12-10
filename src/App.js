@@ -1,11 +1,13 @@
 import "./App.css";
-import Estore from "./components/task/Estore";
+import PlayerParent from "./components/PlayerRoutingTask/PlayerParent";
+// import Estore from "./components/task/Estore";
 
 function App() {
   return (
     <div className="App">
       {/* <ProductTask /> */}
-      <Estore />
+      {/* <Estore /> */}
+      <PlayerParent />
     </div>
   );
 }
