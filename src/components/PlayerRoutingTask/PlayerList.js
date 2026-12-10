@@ -46,9 +46,9 @@ const PlayerCard = ({ player }) => {
             <b>City:</b> {player.city}
           </Typography>
 
-          <Typography color="primary" sx={{ mt: 1 }}>
+          {/* <Typography color="primary" sx={{ mt: 1 }}>
             View Details
-          </Typography>
+          </Typography> */}
         </CardContent>
       </Link>
     </Card>

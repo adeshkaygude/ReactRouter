@@ -1,5 +1,6 @@
 import "./App.css";
-import PlayerParent from "./components/PlayerRoutingTask/PlayerParent";
+import LazyLoading from "./components/lazy-loading/LazyLoading";
+// import PlayerParent from "./components/PlayerRoutingTask/PlayerParent";
 // import Estore from "./components/task/Estore";
 
 function App() {
@@ -7,7 +8,8 @@ function App() {
     <div className="App">
       {/* <ProductTask /> */}
       {/* <Estore /> */}
-      <PlayerParent />
+      {/* <PlayerParent /> */}
+      <LazyLoading />
     </div>
   );
 }

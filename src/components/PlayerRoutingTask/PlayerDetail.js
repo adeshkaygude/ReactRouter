@@ -1,5 +1,5 @@
 import React from "react";
-import { useParams, Link } from "react-router";
+import { useParams } from "react-router";
 
 import data from "./players.json";
 
@@ -7,7 +7,7 @@ import Card from "@mui/material/Card";
 import CardContent from "@mui/material/CardContent";
 import CardMedia from "@mui/material/CardMedia";
 import Typography from "@mui/material/Typography";
-import Button from "@mui/material/Button";
+
 import Box from "@mui/material/Box";
 
 const PlayerDetail = () => {
@@ -70,14 +70,14 @@ const PlayerDetail = () => {
             <b>City:</b> {selectedPlayer.city}
           </Typography>
 
-          <Button
+          {/* <Button
             component={Link}
             to={`/${category.id}`}
             variant="contained"
             sx={{ mt: 2 }}
           >
             Back to Players
-          </Button>
+          </Button> */}
         </CardContent>
       </Card>
     </Box>
