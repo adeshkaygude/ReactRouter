@@ -1,0 +1,864 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "category": "Cricket",
+      "players": [
+        {
+          "id": 101,
+          "name": "Virat Kohli",
+          "age": 38,
+          "gender": "Male",
+          "city": "Delhi",
+          "avatar": "https://placehold.co/300x300?text=Virat+Kohli"
+        },
+        {
+          "id": 102,
+          "name": "Rohit Sharma",
+          "age": 39,
+          "gender": "Male",
+          "city": "Nagpur",
+          "avatar": "https://placehold.co/300x300?text=Rohit+Sharma"
+        },
+        {
+          "id": 103,
+          "name": "Jasprit Bumrah",
+          "age": 33,
+          "gender": "Male",
+          "city": "Ahmedabad",
+          "avatar": "https://placehold.co/300x300?text=Jasprit+Bumrah"
+        },
+        {
+          "id": 104,
+          "name": "Hardik Pandya",
+          "age": 33,
+          "gender": "Male",
+          "city": "Surat",
+          "avatar": "https://placehold.co/300x300?text=Hardik+Pandya"
+        },
+        {
+          "id": 105,
+          "name": "Shubman Gill",
+          "age": 27,
+          "gender": "Male",
+          "city": "Fazilka",
+          "avatar": "https://placehold.co/300x300?text=Shubman+Gill"
+        },
+        {
+          "id": 106,
+          "name": "Smriti Mandhana",
+          "age": 30,
+          "gender": "Female",
+          "city": "Mumbai",
+          "avatar": "https://placehold.co/300x300?text=Smriti+Mandhana"
+        },
+        {
+          "id": 107,
+          "name": "Harmanpreet Kaur",
+          "age": 37,
+          "gender": "Female",
+          "city": "Moga",
+          "avatar": "https://placehold.co/300x300?text=Harmanpreet+Kaur"
+        },
+        {
+          "id": 108,
+          "name": "Jemimah Rodrigues",
+          "age": 26,
+          "gender": "Female",
+          "city": "Mumbai",
+          "avatar": "https://placehold.co/300x300?text=Jemimah+Rodrigues"
+        },
+        {
+          "id": 109,
+          "name": "KL Rahul",
+          "age": 34,
+          "gender": "Male",
+          "city": "Bengaluru",
+          "avatar": "https://placehold.co/300x300?text=KL+Rahul"
+        },
+        {
+          "id": 110,
+          "name": "Ravindra Jadeja",
+          "age": 38,
+          "gender": "Male",
+          "city": "Jamnagar",
+          "avatar": "https://placehold.co/300x300?text=Ravindra+Jadeja"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Football",
+      "players": [
+        {
+          "id": 201,
+          "name": "Sunil Chhetri",
+          "age": 42,
+          "gender": "Male",
+          "city": "Secunderabad",
+          "avatar": "https://placehold.co/300x300?text=Sunil+Chhetri"
+        },
+        {
+          "id": 202,
+          "name": "Gurpreet Singh Sandhu",
+          "age": 34,
+          "gender": "Male",
+          "city": "Chamkour Sahib",
+          "avatar": "https://placehold.co/300x300?text=Gurpreet+Singh+Sandhu"
+        },
+        {
+          "id": 203,
+          "name": "Sandesh Jhingan",
+          "age": 33,
+          "gender": "Male",
+          "city": "Chandigarh",
+          "avatar": "https://placehold.co/300x300?text=Sandesh+Jhingan"
+        },
+        {
+          "id": 204,
+          "name": "Anirudh Thapa",
+          "age": 28,
+          "gender": "Male",
+          "city": "Dehradun",
+          "avatar": "https://placehold.co/300x300?text=Anirudh+Thapa"
+        },
+        {
+          "id": 205,
+          "name": "Lallianzuala Chhangte",
+          "age": 29,
+          "gender": "Male",
+          "city": "Lunglei",
+          "avatar": "https://placehold.co/300x300?text=Lallianzuala+Chhangte"
+        },
+        {
+          "id": 206,
+          "name": "Bala Devi",
+          "age": 36,
+          "gender": "Female",
+          "city": "Manipur",
+          "avatar": "https://placehold.co/300x300?text=Bala+Devi"
+        },
+        {
+          "id": 207,
+          "name": "Ashalata Devi",
+          "age": 33,
+          "gender": "Female",
+          "city": "Imphal",
+          "avatar": "https://placehold.co/300x300?text=Ashalata+Devi"
+        },
+        {
+          "id": 208,
+          "name": "Dangmei Grace",
+          "age": 29,
+          "gender": "Female",
+          "city": "Manipur",
+          "avatar": "https://placehold.co/300x300?text=Dangmei+Grace"
+        },
+        {
+          "id": 209,
+          "name": "Udanta Singh",
+          "age": 30,
+          "gender": "Male",
+          "city": "Manipur",
+          "avatar": "https://placehold.co/300x300?text=Udanta+Singh"
+        },
+        {
+          "id": 210,
+          "name": "Brandon Fernandes",
+          "age": 32,
+          "gender": "Male",
+          "city": "Margao",
+          "avatar": "https://placehold.co/300x300?text=Brandon+Fernandes"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Hockey",
+      "players": [
+        {
+          "id": 301,
+          "name": "Manpreet Singh",
+          "age": 34,
+          "gender": "Male",
+          "city": "Jalandhar",
+          "avatar": "https://placehold.co/300x300?text=Manpreet+Singh"
+        },
+        {
+          "id": 302,
+          "name": "Harmanpreet Singh",
+          "age": 30,
+          "gender": "Male",
+          "city": "Amritsar",
+          "avatar": "https://placehold.co/300x300?text=Harmanpreet+Singh"
+        },
+        {
+          "id": 303,
+          "name": "PR Sreejesh",
+          "age": 38,
+          "gender": "Male",
+          "city": "Kochi",
+          "avatar": "https://placehold.co/300x300?text=PR+Sreejesh"
+        },
+        {
+          "id": 304,
+          "name": "Mandeep Singh",
+          "age": 31,
+          "gender": "Male",
+          "city": "Jalandhar",
+          "avatar": "https://placehold.co/300x300?text=Mandeep+Singh"
+        },
+        {
+          "id": 305,
+          "name": "Hardik Singh",
+          "age": 28,
+          "gender": "Male",
+          "city": "Kapurthala",
+          "avatar": "https://placehold.co/300x300?text=Hardik+Singh"
+        },
+        {
+          "id": 306,
+          "name": "Savita Punia",
+          "age": 36,
+          "gender": "Female",
+          "city": "Sirsa",
+          "avatar": "https://placehold.co/300x300?text=Savita+Punia"
+        },
+        {
+          "id": 307,
+          "name": "Rani Rampal",
+          "age": 32,
+          "gender": "Female",
+          "city": "Shahabad",
+          "avatar": "https://placehold.co/300x300?text=Rani+Rampal"
+        },
+        {
+          "id": 308,
+          "name": "Vandana Katariya",
+          "age": 34,
+          "gender": "Female",
+          "city": "Haridwar",
+          "avatar": "https://placehold.co/300x300?text=Vandana+Katariya"
+        },
+        {
+          "id": 309,
+          "name": "Salima Tete",
+          "age": 25,
+          "gender": "Female",
+          "city": "Simdega",
+          "avatar": "https://placehold.co/300x300?text=Salima+Tete"
+        },
+        {
+          "id": 310,
+          "name": "Navneet Kaur",
+          "age": 30,
+          "gender": "Female",
+          "city": "Shahabad",
+          "avatar": "https://placehold.co/300x300?text=Navneet+Kaur"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Kabaddi",
+      "players": [
+        {
+          "id": 401,
+          "name": "Pardeep Narwal",
+          "age": 29,
+          "gender": "Male",
+          "city": "Rindhana",
+          "avatar": "https://placehold.co/300x300?text=Pardeep+Narwal"
+        },
+        {
+          "id": 402,
+          "name": "Pawan Sehrawat",
+          "age": 30,
+          "gender": "Male",
+          "city": "Delhi",
+          "avatar": "https://placehold.co/300x300?text=Pawan+Sehrawat"
+        },
+        {
+          "id": 403,
+          "name": "Rahul Chaudhari",
+          "age": 33,
+          "gender": "Male",
+          "city": "Jalalpur",
+          "avatar": "https://placehold.co/300x300?text=Rahul+Chaudhari"
+        },
+        {
+          "id": 404,
+          "name": "Deepak Niwas Hooda",
+          "age": 32,
+          "gender": "Male",
+          "city": "Rohtak",
+          "avatar": "https://placehold.co/300x300?text=Deepak+Niwas+Hooda"
+        },
+        {
+          "id": 405,
+          "name": "Maninder Singh",
+          "age": 36,
+          "gender": "Male",
+          "city": "Hoshiarpur",
+          "avatar": "https://placehold.co/300x300?text=Maninder+Singh"
+        },
+        {
+          "id": 406,
+          "name": "Abhilasha Mhatre",
+          "age": 34,
+          "gender": "Female",
+          "city": "Mumbai",
+          "avatar": "https://placehold.co/300x300?text=Abhilasha+Mhatre"
+        },
+        {
+          "id": 407,
+          "name": "Ritu Negi",
+          "age": 33,
+          "gender": "Female",
+          "city": "Sirmaur",
+          "avatar": "https://placehold.co/300x300?text=Ritu+Negi"
+        },
+        {
+          "id": 408,
+          "name": "Payel Chowdhury",
+          "age": 29,
+          "gender": "Female",
+          "city": "Kolkata",
+          "avatar": "https://placehold.co/300x300?text=Payel+Chowdhury"
+        },
+        {
+          "id": 409,
+          "name": "Sonali Shingate",
+          "age": 30,
+          "gender": "Female",
+          "city": "Maharashtra",
+          "avatar": "https://placehold.co/300x300?text=Sonali+Shingate"
+        },
+        {
+          "id": 410,
+          "name": "Sakshi Kumari",
+          "age": 25,
+          "gender": "Female",
+          "city": "Haryana",
+          "avatar": "https://placehold.co/300x300?text=Sakshi+Kumari"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Volleyball",
+      "players": [
+        {
+          "id": 501,
+          "name": "Karthik Madhu",
+          "age": 31,
+          "gender": "Male",
+          "city": "Kozhikode",
+          "avatar": "https://placehold.co/300x300?text=Karthik+Madhu"
+        },
+        {
+          "id": 502,
+          "name": "A. K. S. Bhardwaj",
+          "age": 30,
+          "gender": "Male",
+          "city": "Haryana",
+          "avatar": "https://placehold.co/300x300?text=A.+K.+S.+Bhardwaj"
+        },
+        {
+          "id": 503,
+          "name": "Vinit Kumar",
+          "age": 29,
+          "gender": "Male",
+          "city": "Haryana",
+          "avatar": "https://placehold.co/300x300?text=Vinit+Kumar"
+        },
+        {
+          "id": 504,
+          "name": "Ashwal Rai",
+          "age": 32,
+          "gender": "Male",
+          "city": "Uttar Pradesh",
+          "avatar": "https://placehold.co/300x300?text=Ashwal+Rai"
+        },
+        {
+          "id": 505,
+          "name": "Jerome Vinith",
+          "age": 34,
+          "gender": "Male",
+          "city": "Chennai",
+          "avatar": "https://placehold.co/300x300?text=Jerome+Vinith"
+        },
+        {
+          "id": 506,
+          "name": "Nirmal Tanwar",
+          "age": 30,
+          "gender": "Female",
+          "city": "Rajasthan",
+          "avatar": "https://placehold.co/300x300?text=Nirmal+Tanwar"
+        },
+        {
+          "id": 507,
+          "name": "Jini K. S.",
+          "age": 29,
+          "gender": "Female",
+          "city": "Kerala",
+          "avatar": "https://placehold.co/300x300?text=Jini+K.+S."
+        },
+        {
+          "id": 508,
+          "name": "Soorya Thottangal",
+          "age": 28,
+          "gender": "Female",
+          "city": "Kerala",
+          "avatar": "https://placehold.co/300x300?text=Soorya+Thottangal"
+        },
+        {
+          "id": 509,
+          "name": "Priya",
+          "age": 27,
+          "gender": "Female",
+          "city": "Tamil Nadu",
+          "avatar": "https://placehold.co/300x300?text=Priya"
+        },
+        {
+          "id": 510,
+          "name": "Anusree",
+          "age": 26,
+          "gender": "Female",
+          "city": "Kerala",
+          "avatar": "https://placehold.co/300x300?text=Anusree"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Basketball",
+      "players": [
+        {
+          "id": 601,
+          "name": "Vishesh Bhriguvanshi",
+          "age": 35,
+          "gender": "Male",
+          "city": "Varanasi",
+          "avatar": "https://placehold.co/300x300?text=Vishesh+Bhriguvanshi"
+        },
+        {
+          "id": 602,
+          "name": "Amritpal Singh",
+          "age": 35,
+          "gender": "Male",
+          "city": "Gurdaspur",
+          "avatar": "https://placehold.co/300x300?text=Amritpal+Singh"
+        },
+        {
+          "id": 603,
+          "name": "Yadwinder Singh",
+          "age": 38,
+          "gender": "Male",
+          "city": "Punjab",
+          "avatar": "https://placehold.co/300x300?text=Yadwinder+Singh"
+        },
+        {
+          "id": 604,
+          "name": "Aravind Annadurai",
+          "age": 32,
+          "gender": "Male",
+          "city": "Chennai",
+          "avatar": "https://placehold.co/300x300?text=Aravind+Annadurai"
+        },
+        {
+          "id": 605,
+          "name": "Prashant Singh",
+          "age": 29,
+          "gender": "Male",
+          "city": "Uttar Pradesh",
+          "avatar": "https://placehold.co/300x300?text=Prashant+Singh"
+        },
+        {
+          "id": 606,
+          "name": "Anitha Pauldurai",
+          "age": 40,
+          "gender": "Female",
+          "city": "Chennai",
+          "avatar": "https://placehold.co/300x300?text=Anitha+Pauldurai"
+        },
+        {
+          "id": 607,
+          "name": "Geethu Anna Jose",
+          "age": 40,
+          "gender": "Female",
+          "city": "Thodupuzha",
+          "avatar": "https://placehold.co/300x300?text=Geethu+Anna+Jose"
+        },
+        {
+          "id": 608,
+          "name": "Raspreet Sidhu",
+          "age": 39,
+          "gender": "Female",
+          "city": "Delhi",
+          "avatar": "https://placehold.co/300x300?text=Raspreet+Sidhu"
+        },
+        {
+          "id": 609,
+          "name": "Divya Singh",
+          "age": 43,
+          "gender": "Female",
+          "city": "Varanasi",
+          "avatar": "https://placehold.co/300x300?text=Divya+Singh"
+        },
+        {
+          "id": 610,
+          "name": "Shireen Limaye",
+          "age": 34,
+          "gender": "Female",
+          "city": "Pune",
+          "avatar": "https://placehold.co/300x300?text=Shireen+Limaye"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Badminton",
+      "players": [
+        {
+          "id": 701,
+          "name": "PV Sindhu",
+          "age": 31,
+          "gender": "Female",
+          "city": "Hyderabad",
+          "avatar": "https://placehold.co/300x300?text=PV+Sindhu"
+        },
+        {
+          "id": 702,
+          "name": "Saina Nehwal",
+          "age": 36,
+          "gender": "Female",
+          "city": "Hisar",
+          "avatar": "https://placehold.co/300x300?text=Saina+Nehwal"
+        },
+        {
+          "id": 703,
+          "name": "Lakshya Sen",
+          "age": 25,
+          "gender": "Male",
+          "city": "Almora",
+          "avatar": "https://placehold.co/300x300?text=Lakshya+Sen"
+        },
+        {
+          "id": 704,
+          "name": "Kidambi Srikanth",
+          "age": 33,
+          "gender": "Male",
+          "city": "Ravulapalem",
+          "avatar": "https://placehold.co/300x300?text=Kidambi+Srikanth"
+        },
+        {
+          "id": 705,
+          "name": "HS Prannoy",
+          "age": 34,
+          "gender": "Male",
+          "city": "Delhi",
+          "avatar": "https://placehold.co/300x300?text=HS+Prannoy"
+        },
+        {
+          "id": 706,
+          "name": "Satwiksairaj Rankireddy",
+          "age": 25,
+          "gender": "Male",
+          "city": "Amalapuram",
+          "avatar": "https://placehold.co/300x300?text=Satwiksairaj+Rankireddy"
+        },
+        {
+          "id": 707,
+          "name": "Chirag Shetty",
+          "age": 29,
+          "gender": "Male",
+          "city": "Mumbai",
+          "avatar": "https://placehold.co/300x300?text=Chirag+Shetty"
+        },
+        {
+          "id": 708,
+          "name": "Ashwini Ponnappa",
+          "age": 37,
+          "gender": "Female",
+          "city": "Bengaluru",
+          "avatar": "https://placehold.co/300x300?text=Ashwini+Ponnappa"
+        },
+        {
+          "id": 709,
+          "name": "Treesa Jolly",
+          "age": 23,
+          "gender": "Female",
+          "city": "Chalakudy",
+          "avatar": "https://placehold.co/300x300?text=Treesa+Jolly"
+        },
+        {
+          "id": 710,
+          "name": "Gayatri Gopichand",
+          "age": 23,
+          "gender": "Female",
+          "city": "Hyderabad",
+          "avatar": "https://placehold.co/300x300?text=Gayatri+Gopichand"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category": "Tennis",
+      "players": [
+        {
+          "id": 801,
+          "name": "Sania Mirza",
+          "age": 40,
+          "gender": "Female",
+          "city": "Mumbai",
+          "avatar": "https://placehold.co/300x300?text=Sania+Mirza"
+        },
+        {
+          "id": 802,
+          "name": "Rohan Bopanna",
+          "age": 46,
+          "gender": "Male",
+          "city": "Bengaluru",
+          "avatar": "https://placehold.co/300x300?text=Rohan+Bopanna"
+        },
+        {
+          "id": 803,
+          "name": "Sumit Nagal",
+          "age": 29,
+          "gender": "Male",
+          "city": "Jhajjar",
+          "avatar": "https://placehold.co/300x300?text=Sumit+Nagal"
+        },
+        {
+          "id": 804,
+          "name": "Ramkumar Ramanathan",
+          "age": 32,
+          "gender": "Male",
+          "city": "Chennai",
+          "avatar": "https://placehold.co/300x300?text=Ramkumar+Ramanathan"
+        },
+        {
+          "id": 805,
+          "name": "Yuki Bhambri",
+          "age": 34,
+          "gender": "Male",
+          "city": "New Delhi",
+          "avatar": "https://placehold.co/300x300?text=Yuki+Bhambri"
+        },
+        {
+          "id": 806,
+          "name": "Ankita Raina",
+          "age": 33,
+          "gender": "Female",
+          "city": "Ahmedabad",
+          "avatar": "https://placehold.co/300x300?text=Ankita+Raina"
+        },
+        {
+          "id": 807,
+          "name": "Karman Thandi",
+          "age": 28,
+          "gender": "Female",
+          "city": "Delhi",
+          "avatar": "https://placehold.co/300x300?text=Karman+Thandi"
+        },
+        {
+          "id": 808,
+          "name": "Prajnesh Gunneswaran",
+          "age": 37,
+          "gender": "Male",
+          "city": "Chennai",
+          "avatar": "https://placehold.co/300x300?text=Prajnesh+Gunneswaran"
+        },
+        {
+          "id": 809,
+          "name": "Saketh Myneni",
+          "age": 39,
+          "gender": "Male",
+          "city": "Hyderabad",
+          "avatar": "https://placehold.co/300x300?text=Saketh+Myneni"
+        },
+        {
+          "id": 810,
+          "name": "Arjun Kadhe",
+          "age": 32,
+          "gender": "Male",
+          "city": "Pune",
+          "avatar": "https://placehold.co/300x300?text=Arjun+Kadhe"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category": "Athletics",
+      "players": [
+        {
+          "id": 901,
+          "name": "Neeraj Chopra",
+          "age": 29,
+          "gender": "Male",
+          "city": "Panipat",
+          "avatar": "https://placehold.co/300x300?text=Neeraj+Chopra"
+        },
+        {
+          "id": 902,
+          "name": "Avinash Sable",
+          "age": 32,
+          "gender": "Male",
+          "city": "Beed",
+          "avatar": "https://placehold.co/300x300?text=Avinash+Sable"
+        },
+        {
+          "id": 903,
+          "name": "Kishore Jena",
+          "age": 31,
+          "gender": "Male",
+          "city": "Puri",
+          "avatar": "https://placehold.co/300x300?text=Kishore+Jena"
+        },
+        {
+          "id": 904,
+          "name": "Tajinderpal Singh Toor",
+          "age": 32,
+          "gender": "Male",
+          "city": "Moga",
+          "avatar": "https://placehold.co/300x300?text=Tajinderpal+Singh+Toor"
+        },
+        {
+          "id": 905,
+          "name": "Amoj Jacob",
+          "age": 28,
+          "gender": "Male",
+          "city": "Delhi",
+          "avatar": "https://placehold.co/300x300?text=Amoj+Jacob"
+        },
+        {
+          "id": 906,
+          "name": "Hima Das",
+          "age": 27,
+          "gender": "Female",
+          "city": "Dhing",
+          "avatar": "https://placehold.co/300x300?text=Hima+Das"
+        },
+        {
+          "id": 907,
+          "name": "Dutee Chand",
+          "age": 30,
+          "gender": "Female",
+          "city": "Jajpur",
+          "avatar": "https://placehold.co/300x300?text=Dutee+Chand"
+        },
+        {
+          "id": 908,
+          "name": "Annu Rani",
+          "age": 34,
+          "gender": "Female",
+          "city": "Meerut",
+          "avatar": "https://placehold.co/300x300?text=Annu+Rani"
+        },
+        {
+          "id": 909,
+          "name": "Jyothi Yarraji",
+          "age": 27,
+          "gender": "Female",
+          "city": "Visakhapatnam",
+          "avatar": "https://placehold.co/300x300?text=Jyothi+Yarraji"
+        },
+        {
+          "id": 910,
+          "name": "Parul Chaudhary",
+          "age": 31,
+          "gender": "Female",
+          "city": "Meerut",
+          "avatar": "https://placehold.co/300x300?text=Parul+Chaudhary"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category": "Wrestling",
+      "players": [
+        {
+          "id": 1001,
+          "name": "Bajrang Punia",
+          "age": 33,
+          "gender": "Male",
+          "city": "Khudan",
+          "avatar": "https://placehold.co/300x300?text=Bajrang+Punia"
+        },
+        {
+          "id": 1002,
+          "name": "Aman Sehrawat",
+          "age": 24,
+          "gender": "Male",
+          "city": "Jhajjar",
+          "avatar": "https://placehold.co/300x300?text=Aman+Sehrawat"
+        },
+        {
+          "id": 1003,
+          "name": "Deepak Punia",
+          "age": 27,
+          "gender": "Male",
+          "city": "Chhara",
+          "avatar": "https://placehold.co/300x300?text=Deepak+Punia"
+        },
+        {
+          "id": 1004,
+          "name": "Yogeshwar Dutt",
+          "age": 44,
+          "gender": "Male",
+          "city": "Bhainswal Kalan",
+          "avatar": "https://placehold.co/300x300?text=Yogeshwar+Dutt"
+        },
+        {
+          "id": 1005,
+          "name": "Sushil Kumar",
+          "age": 43,
+          "gender": "Male",
+          "city": "Baprola",
+          "avatar": "https://placehold.co/300x300?text=Sushil+Kumar"
+        },
+        {
+          "id": 1006,
+          "name": "Vinesh Phogat",
+          "age": 32,
+          "gender": "Female",
+          "city": "Balali",
+          "avatar": "https://placehold.co/300x300?text=Vinesh+Phogat"
+        },
+        {
+          "id": 1007,
+          "name": "Sakshi Malik",
+          "age": 34,
+          "gender": "Female",
+          "city": "Rohtak",
+          "avatar": "https://placehold.co/300x300?text=Sakshi+Malik"
+        },
+        {
+          "id": 1008,
+          "name": "Anshu Malik",
+          "age": 25,
+          "gender": "Female",
+          "city": "Nidani",
+          "avatar": "https://placehold.co/300x300?text=Anshu+Malik"
+        },
+        {
+          "id": 1009,
+          "name": "Antim Panghal",
+          "age": 22,
+          "gender": "Female",
+          "city": "Bhagana",
+          "avatar": "https://placehold.co/300x300?text=Antim+Panghal"
+        },
+        {
+          "id": 1010,
+          "name": "Geeta Phogat",
+          "age": 38,
+          "gender": "Female",
+          "city": "Balali",
+          "avatar": "https://placehold.co/300x300?text=Geeta+Phogat"
+        }
+      ]
+    }
+  ]
+}
