@@ -1,27 +1,31 @@
 import React, { useMemo } from "react";
-import { useParams } from "react-router";
 import data from "./user.json";
+import { useParams } from "react-router";
 
 const RightComponent = () => {
   const { id } = useParams();
 
-  const user = useMemo(() => {
-    return data.users.find((d) => d.id === Number(id));
-  }, [id]);
+  const users = useMemo(() => data.find((u) => u.id === Number(id)), [id]);
 
-  if (!user) {
-    return <h3>User not found</h3>;
+  if (!id) {
+    return <h2>Select a user from the left side</h2>;
+  }
+
+  if (!users) {
+    return <h2>User not found!</h2>;
   }
 
   return (
-    <>
-      <h1>{user.name}</h1>
-      <h2>{user.age}</h2>
-      <p>{user.city}</p>
-      <p>{user.gender}</p>
-      <p>{user.profession}</p>
-      <p>{user.email}</p>
-    </>
+    <div>
+      <h2>User Details</h2>
+
+      <h2>Name: {users.name}</h2>
+      <p>Age: {users.age}</p>
+      <p>Gender: {users.gender}</p>
+      <p>City: {users.city}</p>
+      <p>Email: {users.email}</p>
+      <p>Profession: {users.profession}</p>
+    </div>
   );
 };
 
