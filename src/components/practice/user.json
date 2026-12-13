@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "age": 22,
+      "gender": "Male",
+      "city": "Pune",
+      "email": "rahul@gmail.com",
+      "profession": "Developer"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patil",
+      "age": 21,
+      "gender": "Female",
+      "city": "Mumbai",
+      "email": "priya@gmail.com",
+      "profession": "Designer"
+    },
+    {
+      "id": 3,
+      "name": "Amit Kulkarni",
+      "age": 24,
+      "gender": "Male",
+      "city": "Nashik",
+      "email": "amit@gmail.com",
+      "profession": "Software Engineer"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Deshmukh",
+      "age": 23,
+      "gender": "Female",
+      "city": "Nagpur",
+      "email": "sneha@gmail.com",
+      "profession": "Teacher"
+    },
+    {
+      "id": 5,
+      "name": "Rohit Jadhav",
+      "age": 25,
+      "gender": "Male",
+      "city": "Kolhapur",
+      "email": "rohit@gmail.com",
+      "profession": "Accountant"
+    },
+    {
+      "id": 6,
+      "name": "Neha Shinde",
+      "age": 22,
+      "gender": "Female",
+      "city": "Satara",
+      "email": "neha@gmail.com",
+      "profession": "Doctor"
+    },
+    {
+      "id": 7,
+      "name": "Akash More",
+      "age": 26,
+      "gender": "Male",
+      "city": "Solapur",
+      "email": "akash@gmail.com",
+      "profession": "Business Analyst"
+    },
+    {
+      "id": 8,
+      "name": "Pooja Pawar",
+      "age": 20,
+      "gender": "Female",
+      "city": "Sangli",
+      "email": "pooja@gmail.com",
+      "profession": "Student"
+    },
+    {
+      "id": 9,
+      "name": "Sagar Gaikwad",
+      "age": 27,
+      "gender": "Male",
+      "city": "Aurangabad",
+      "email": "sagar@gmail.com",
+      "profession": "Manager"
+    },
+    {
+      "id": 10,
+      "name": "Kavita More",
+      "age": 24,
+      "gender": "Female",
+      "city": "Latur",
+      "email": "kavita@gmail.com",
+      "profession": "Developer"
+    }
+  ]
+}
