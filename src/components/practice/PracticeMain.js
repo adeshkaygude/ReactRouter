@@ -11,7 +11,7 @@ const PracticeMain = () => {
       <Routes>
         <Route index element={<h3>home page</h3>} />
         <Route path="leftcomponent" element={<LeftComponent />} />
-        <Route path="rightcomponent" element={<RightComponent />} />
+        {/* <Route path="rightcomponent" element={<RightComponent />} /> */}
         <Route path="user/:id" element={<RightComponent />} />
       </Routes>
     </div>
