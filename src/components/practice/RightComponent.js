@@ -1,30 +1,40 @@
 import React, { useMemo } from "react";
 import data from "./user.json";
-import { useParams } from "react-router";
+import { useParams, useSearchParams } from "react-router";
 
 const RightComponent = () => {
   const { id } = useParams();
 
-  const users = useMemo(() => data.find((u) => u.id === Number(id)), [id]);
+  const [searchParams] = useSearchParams();
+
+  const city = searchParams.get("city");
+
+  const user = useMemo(() => {
+    return data.find((e) => {
+      return e.id === Number(id) && (!city || e.city === city);
+    });
+  }, [id, city]);
 
   if (!id) {
-    return <h2>Select a user from the left side</h2>;
+    return <h2>Please select user</h2>;
   }
 
-  if (!users) {
-    return <h2>User not found!</h2>;
+  if (!user) {
+    return <h2>User not found in selected city</h2>;
   }
+
+  const { name, age, gender, email, profession } = user;
 
   return (
     <div>
       <h2>User Details</h2>
 
-      <h2>Name: {users.name}</h2>
-      <p>Age: {users.age}</p>
-      <p>Gender: {users.gender}</p>
-      <p>City: {users.city}</p>
-      <p>Email: {users.email}</p>
-      <p>Profession: {users.profession}</p>
+      <p>Name: {name}</p>
+      <p>Age: {age}</p>
+      <p>Gender: {gender}</p>
+      <p>City: {user.city}</p>
+      <p>Email: {email}</p>
+      <p>Profession: {profession}</p>
     </div>
   );
 };

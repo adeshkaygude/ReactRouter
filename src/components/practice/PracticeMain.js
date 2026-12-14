@@ -1,12 +1,15 @@
 import React from "react";
-import LeftComponent from "./LeftComponent";
-import RightComponent from "./RightComponent";
 import { Route, Routes } from "react-router";
+
+const LeftComponent = React.lazy(() => import("./LeftComponent"));
+const RightComponent = React.lazy(() => import("./RightComponent"));
+const FilterByCity = React.lazy(() => import("./FilterByCity"));
 
 const PracticeMain = () => {
   return (
-    <div style={{ display: "flex", gap: "20px" }}>
-      <div style={{ width: "30%", borderRight: "1px solid gray" }}>
+    <div style={{ display: "flex" }}>
+      <div style={{ width: "30%" }}>
+        <FilterByCity />
         <LeftComponent />
       </div>
 
