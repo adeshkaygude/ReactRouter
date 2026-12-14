@@ -14,6 +14,8 @@ const PracticeMain = () => {
       </div>
 
       <div style={{ width: "70%" }}>
+
+        
         <Routes>
           <Route index element={<RightComponent />} />
           <Route path="user/:id" element={<RightComponent />} />
