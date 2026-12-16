@@ -1,11 +1,4 @@
 import React, { useState } from "react";
-
-import Button from "@mui/material/Button";
-import Container from "@mui/material/Container";
-import Paper from "@mui/material/Paper";
-import Stack from "@mui/material/Stack";
-import TextField from "@mui/material/TextField";
-
 import { useNavigate } from "react-router";
 
 const Login = ({ setIsAuth }) => {
@@ -19,52 +12,50 @@ const Login = ({ setIsAuth }) => {
   const handleChange = (e) => {
     const { name, value } = e.target;
 
-    setUser((prevUser) => ({
-      ...prevUser,
+    setUser({
+      ...user,
       [name]: value,
-    }));
+    });
   };
 
   const handleLogin = () => {
     if (user.userName === "abc" && user.password === "abcd123") {
       setIsAuth(true);
-      navigate("/dashboard", { replace: true });
+
+      navigate("/dashboard");
     } else {
-      alert("Invalid username or password");
+      alert("Invalid Username or Password");
     }
   };
 
   return (
-    <Container maxWidth="sm">
-      <Paper sx={{ padding: 3, marginTop: 5 }}>
-        <h3>Login Component</h3>
+    <div>
+      <h2>Login Page</h2>
 
-        <Stack spacing={3}>
-          <TextField
-            fullWidth
-            label="Username"
-            variant="outlined"
-            name="userName"
-            value={user.userName}
-            onChange={handleChange}
-          />
+      <input
+        type="text"
+        name="userName"
+        placeholder="Enter Username"
+        value={user.userName}
+        onChange={handleChange}
+      />
 
-          <TextField
-            fullWidth
-            label="Password"
-            type="password"
-            variant="outlined"
-            name="password"
-            value={user.password}
-            onChange={handleChange}
-          />
+      <br />
+      <br />
 
-          <Button onClick={handleLogin} variant="contained">
-            Login
-          </Button>
-        </Stack>
-      </Paper>
-    </Container>
+      <input
+        type="password"
+        name="password"
+        placeholder="Enter Password"
+        value={user.password}
+        onChange={handleChange}
+      />
+
+      <br />
+      <br />
+
+      <button onClick={handleLogin}>Login</button>
+    </div>
   );
 };
 

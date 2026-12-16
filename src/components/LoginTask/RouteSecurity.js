@@ -1,29 +1,27 @@
 import React, { useState } from "react";
-import { Navigate, Route, Routes } from "react-router";
+import { Routes, Route, Navigate } from "react-router";
 
-import Header from "./Header";
-import Home from "./Home";
-import Login from "./Login";
-import Dashboard from "./Dashboard";
-import Contact from "./Contact";
-import Profile from "./Profile";
+import Header from "./components/Header";
+import Home from "./components/Home";
+import Login from "./components/Login";
+import Dashboard from "./components/Dashboard";
+import Contact from "./components/Contact";
+import Profile from "./components/Profile";
 
 const RouteSecurity = () => {
   const [isAuth, setIsAuth] = useState(false);
 
   // Private Route
   const PrivateRoute = ({ children }) => {
-    return isAuth ? children : <Navigate to="/login" replace />;
+    return isAuth ? children : <Navigate to="/login" />;
   };
 
   return (
     <div>
       <Header isAuth={isAuth} setIsAuth={setIsAuth} />
 
-      <h3>Route Security</h3>
-
       <Routes>
-        <Route index element={<Home />} />
+        <Route path="/" element={<Home />} />
 
         <Route path="/contact" element={<Contact />} />
 
@@ -47,7 +45,7 @@ const RouteSecurity = () => {
           }
         />
 
-        <Route path="*" element={<Navigate to="/" replace />} />
+        <Route path="*" element={<Navigate to="/" />} />
       </Routes>
     </div>
   );

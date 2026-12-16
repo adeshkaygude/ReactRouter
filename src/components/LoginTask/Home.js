@@ -3,7 +3,7 @@ import React from "react";
 const Home = () => {
   return (
     <div>
-      <h3>Home Component</h3>
+      <h2>Home Page</h2>
       <p>Welcome to our website.</p>
     </div>
   );

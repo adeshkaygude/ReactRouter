@@ -3,8 +3,8 @@ import React from "react";
 const Profile = () => {
   return (
     <div>
-      <h3>Profile Components</h3>
-      <p>{"Sample content ".repeat(100)}</p>
+      <h2>Profile Page</h2>
+      <p>Welcome to Profile.</p>
     </div>
   );
 };
